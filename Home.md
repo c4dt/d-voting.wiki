@@ -1,3 +1,3 @@
 Documentation of d-voting.
 
-- [Addresses]
+- [[Addresses]]
